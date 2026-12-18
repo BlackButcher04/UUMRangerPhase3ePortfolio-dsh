@@ -318,10 +318,11 @@ window.PORTFOLIO_CONTENT = {
       "Revision rationale linked to design principles",
       "Tested prototype ready to share"
     ],
-    figmaUrl: "",
+    figmaUrl:
+      "https://www.figma.com/proto/KdYV4mnrqf0PfNhCQQ2oUO/myPlanner?node-id=0-1&t=TOQMwnwIjkQAd3t4-1",
     figmaTitle: "Embedded Figma prototype",
     figmaNote:
-      "Paste the Figma share URL into endpoint.figmaUrl in assets/js/content.js. It is converted into an embed automatically.",
+      "The interactive prototype is embedded from Figma. Use the button to open it in a new tab if the embed does not load.",
     figmaFallbackTitle: "Add your Figma prototype link",
     figmaFallbackDetail:
       "Set endpoint.figmaUrl in assets/js/content.js to your Figma prototype URL. The live embed will appear here.",

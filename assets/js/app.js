@@ -92,7 +92,7 @@
     }
 
     var href = url.toString();
-    var embed = url.pathname.indexOf("/embed") === 0
+    var embed = host === "embed.figma.com" || url.pathname.indexOf("/embed") === 0
       ? href
       : "https://www.figma.com/embed?embed_host=share&url=" + encodeURIComponent(href);
 

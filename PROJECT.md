@@ -49,7 +49,7 @@ and `showDesignSwitcher` in `content.js` to lock the final design.
 | M0 | Intake, plan and approval | Done — approved with Signal as the chosen design |
 | M1 | Build static e-portfolio, content layer, three layouts, placeholders | Done |
 | M2 | Local verification: syntax, links, content checks, screenshots at desktop and mobile widths | Done |
-| M3 | Commit baseline, tag `v0.1.0`, push and publish via GitHub Pages | Pending — this commit is the `v0.1.0` release baseline |
+| M3 | Commit baseline, tag `v0.1.0`, push and publish via GitHub Pages | Done — published at https://blackbutcher04.github.io/UUMRangerPhase3ePortfolio-dsh/ |
 
 ## Decisions
 
@@ -62,6 +62,9 @@ and `showDesignSwitcher` in `content.js` to lock the final design.
   copy/placeholders. No real participants, observations or findings are invented.
 - Figma embed URLs are validated and converted into an embed URL; an empty or
   invalid value shows a clear placeholder instead of a broken iframe.
+- The Phase 3 endpoint embeds the myPlanner prototype from its `/proto/` share
+  URL. Direct `embed.figma.com` URLs are passed through unchanged; other Figma
+  share URLs are converted to the standard embed URL.
 - GitHub Pages is enabled from the `main` branch root with `.nojekyll`. No Actions
   workflow file is added because the current GitHub token lacks `workflow` scope.
 - The site is self-contained: no external font, script, stylesheet or analytics
@@ -76,7 +79,6 @@ and `showDesignSwitcher` in `content.js` to lock the final design.
   implications.
 - Five-user testing photo, testing session photos/screenshots, before/after
   prototype screenshots.
-- Figma prototype share URL for the embedded endpoint.
 - Set `meta.showTemplateNotice` to `false` after replacing the demo content.
 
 ## Verification
@@ -89,7 +91,8 @@ and `showDesignSwitcher` in `content.js` to lock the final design.
   horizontal overflow, and no console or page errors.
 - Rendered DOM check: required section headings present, no `undefined`, `NaN`
   or `[object Object]` values, and all images loaded after becoming visible.
-- Git tag `v0.1.0` points at the pushed commit; GitHub Pages URL returns HTTP 200.
+- Git tag `v0.1.1` points at the pushed commit; the live GitHub Pages endpoint
+  returns HTTP 200 and renders the embedded Figma prototype.
 
 ## Progress log
 
@@ -99,3 +102,4 @@ and `showDesignSwitcher` in `content.js` to lock the final design.
 | 2026-12-18 | Built the static e-portfolio, editable content layer, three layouts and placeholder artwork | `index.html`, `assets/**`, `README.md` | `node --check` passes for both scripts; browser render succeeds | All demo research content and placeholders are clearly labelled |
 | 2026-12-18 | Completed local cross-layout and responsive verification | `assets/css/styles.css` | Desktop/mobile checks pass; 15 HTTP 200 responses; no page-level overflow; no console errors | Fixed low-contrast Storyboard reflection caption found during visual review |
 | 2026-12-18 | Prepared the `v0.1.0` release baseline | Project files | Working tree ready for `git add`, commit and annotated tag | Push and branch-based GitHub Pages enablement are next under the approved plan |
+| 2026-12-19 | Embedded the myPlanner prototype in the Phase 3 endpoint; made direct `embed.figma.com` links pass through unchanged | `assets/js/content.js`, `assets/js/app.js` | Local iframe, CTA and URL-resolver checks pass; `v0.1.1` release prepared | The Figma file itself was not modified |
