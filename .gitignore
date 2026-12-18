@@ -1,0 +1,16 @@
+# Local OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Local preview / tooling artifacts
+.dsh-tmp/
+node_modules/
+*.log
+
+# Environment files (this static site needs none)
+.env
+.env.*
+

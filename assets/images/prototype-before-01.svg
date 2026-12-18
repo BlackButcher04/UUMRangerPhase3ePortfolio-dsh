@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-label="Placeholder for the original prototype screenshot">
+  <defs>
+    <pattern id="b1grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#d3dde8" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="480" rx="24" fill="#e8eef5"/>
+  <rect width="720" height="480" rx="24" fill="url(#b1grid)"/>
+  <rect x="34" y="34" width="96" height="30" rx="15" fill="#46586c"/>
+  <text x="82" y="54" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#ffffff">BEFORE</text>
+  <text x="34" y="105" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" fill="#182c40">Original flow</text>
+  <text x="34" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#63778b">Replace with the original prototype screenshot.</text>
+
+  <!-- two competing screens -->
+  <rect x="222" y="150" width="168" height="288" rx="22" fill="#ffffff" stroke="#bcc9d7" stroke-width="2"/>
+  <rect x="286" y="162" width="40" height="5" rx="2.5" fill="#c5d0dc"/>
+  <rect x="242" y="184" width="128" height="45" rx="8" fill="#edf1f5"/>
+  <rect x="242" y="240" width="128" height="45" rx="8" fill="#edf1f5"/>
+  <rect x="242" y="296" width="128" height="45" rx="8" fill="#edf1f5"/>
+  <rect x="256" y="198" width="66" height="7" rx="3.5" fill="#8b9bac"/>
+  <rect x="256" y="254" width="82" height="7" rx="3.5" fill="#8b9bac"/>
+  <rect x="256" y="310" width="56" height="7" rx="3.5" fill="#8b9bac"/>
+  <rect x="242" y="374" width="128" height="30" rx="7" fill="#c6d0da"/>
+  <rect x="272" y="385" width="68" height="7" rx="3.5" fill="#6f8295"/>
+
+  <rect x="342" y="194" width="168" height="288" rx="22" fill="#ffffff" stroke="#bcc9d7" stroke-width="2"/>
+  <rect x="406" y="206" width="40" height="5" rx="2.5" fill="#c5d0dc"/>
+  <rect x="362" y="228" width="128" height="92" rx="8" fill="#edf1f5"/>
+  <rect x="376" y="244" width="72" height="8" rx="4" fill="#8b9bac"/>
+  <rect x="376" y="260" width="96" height="6" rx="3" fill="#aab8c6"/>
+  <rect x="376" y="276" width="82" height="6" rx="3" fill="#aab8c6"/>
+  <rect x="362" y="334" width="128" height="45" rx="8" fill="#edf1f5"/>
+  <rect x="362" y="392" width="128" height="30" rx="7" fill="#c6d0da"/>
+  <rect x="392" y="403" width="68" height="7" rx="3.5" fill="#6f8295"/>
+
+  <!-- unclear decision marker -->
+  <circle cx="548" cy="292" r="44" fill="#ffffff" stroke="#ffb3a8" stroke-width="3"/>
+  <text x="548" y="306" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#e76556">?</text>
+  <path d="M478 262 L514 280" stroke="#e76556" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 7"/>
+  <path d="M448 230 L474 258" stroke="#e76556" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 7"/>
+
+  <rect x="420" y="448" width="266" height="1" fill="#cfdae5"/>
+  <text x="34" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#63778b">Placeholder · original prototype</text>
+</svg>

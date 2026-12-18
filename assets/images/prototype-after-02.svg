@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-label="Placeholder for another revised prototype screenshot">
+  <defs>
+    <linearGradient id="a2bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef4ff"/>
+      <stop offset="1" stop-color="#e4f7f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" rx="24" fill="url(#a2bg)"/>
+  <rect x="34" y="34" width="96" height="30" rx="15" fill="#2456b8"/>
+  <text x="82" y="54" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#ffffff">AFTER</text>
+  <text x="34" y="105" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800" fill="#122748">Clearer screen</text>
+  <text x="34" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#587089">Replace with the revised prototype screenshot.</text>
+
+  <!-- browser wireframe -->
+  <rect x="118" y="164" width="480" height="252" rx="14" fill="#ffffff" stroke="#1b3557" stroke-width="3"/>
+  <rect x="118" y="164" width="480" height="38" rx="14" fill="#1b3557"/>
+  <rect x="118" y="184" width="480" height="18" fill="#1b3557"/>
+  <circle cx="144" cy="183" r="5" fill="#ff8d7e"/>
+  <circle cx="162" cy="183" r="5" fill="#ffd166"/>
+  <circle cx="180" cy="183" r="5" fill="#8ce99a"/>
+  <rect x="208" y="174" width="250" height="18" rx="9" fill="#2f4d74"/>
+
+  <!-- clear header and primary action -->
+  <rect x="138" y="218" width="134" height="10" rx="5" fill="#122748"/>
+  <rect x="138" y="238" width="212" height="7" rx="3.5" fill="#93a8bd"/>
+  <rect x="138" y="254" width="170" height="7" rx="3.5" fill="#93a8bd"/>
+  <rect x="138" y="284" width="142" height="38" rx="19" fill="#2bb4d6"/>
+  <rect x="162" y="299" width="94" height="8" rx="4" fill="#062330"/>
+  <rect x="300" y="284" width="276" height="76" rx="12" fill="#f6f9fc" stroke="#d6e2ee"/>
+  <circle cx="328" cy="310" r="13" fill="#dff7ee"/>
+  <text x="328" y="315" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#1d7c60">i</text>
+  <rect x="354" y="300" width="102" height="9" rx="4.5" fill="#122748"/>
+  <rect x="320" y="330" width="224" height="6" rx="3" fill="#a9bccd"/>
+  <rect x="320" y="344" width="160" height="6" rx="3" fill="#a9bccd"/>
+
+  <rect x="138" y="372" width="438" height="1" fill="#e1eaf2"/>
+  <rect x="138" y="386" width="78" height="8" rx="4" fill="#5f7e97"/>
+  <rect x="512" y="380" width="64" height="20" rx="10" fill="#e4f7f0"/>
+  <circle cx="530" cy="390" r="4" fill="#1d7c60"/>
+  <rect x="540" y="386" width="24" height="7" rx="3.5" fill="#1d7c60"/>
+
+  <!-- clearer cue -->
+  <rect x="430" y="216" width="144" height="52" rx="12" fill="#e8f8f3" stroke="#9fdccb"/>
+  <circle cx="452" cy="242" r="12" fill="#1d7c60"/>
+  <path d="M446 242l4 4 8-9" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="474" y="232" width="82" height="8" rx="4" fill="#14523f"/>
+  <rect x="474" y="248" width="62" height="6" rx="3" fill="#579884"/>
+
+  <text x="118" y="464" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#587089">Placeholder · revised prototype</text>
+</svg>

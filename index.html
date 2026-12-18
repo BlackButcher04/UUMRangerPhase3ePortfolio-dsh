@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-layout="signal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UUM Ranger — Phase 3 Usability E-Portfolio</title>
+  <meta name="description" content="Usability testing, UX findings and prototype iteration for the UUM Ranger Phase 3 e-portfolio.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:title" content="UUM Ranger — Phase 3 Usability E-Portfolio">
+  <meta property="og:description" content="Usability testing, UX findings and prototype iteration for the UUM Ranger Phase 3 e-portfolio.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="template-notice" id="template-notice" hidden></div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" id="brand" href="#overview" aria-label="UUM Ranger"></a>
+      <div class="design-picker" id="design-picker" hidden>
+        <label for="design-select">Design</label>
+        <select id="design-select" aria-label="Preview design layout"></select>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="overview" aria-labelledby="hero-title">
+      <div class="hero-inner" id="hero"></div>
+    </section>
+
+    <div class="layout-shell">
+      <nav class="section-rail" id="section-rail" aria-label="Portfolio sections"></nav>
+      <div class="content" id="content">
+        <section class="section section--testing" id="usability-testing" aria-labelledby="testing-title"></section>
+        <section class="section section--findings" id="ux-findings" aria-labelledby="findings-title"></section>
+        <section class="section section--iteration" id="prototype-iteration" aria-labelledby="iteration-title"></section>
+        <section class="section section--endpoint" id="phase-3-endpoint" aria-labelledby="endpoint-title"></section>
+      </div>
+    </div>
+
+    <noscript>
+      <div class="noscript-message">
+        <h1>JavaScript is needed to show this portfolio</h1>
+        <p>This static site loads its text and graphic information from <code>assets/js/content.js</code>. Enable JavaScript and reload the page to read the portfolio.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner" id="footer"></div>
+  </footer>
+</body>
+</html>
